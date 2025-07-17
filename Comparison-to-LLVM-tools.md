@@ -2,7 +2,6 @@ LLVM has re-implementations of some of the Apple cctools, this page should docum
 
 All:
 - Supports iPhoneOS 1.x binaries
-- Supports PowerPC binaries (except ld64)
 
 strip:
 - Apple's strip CLI interface is different. LLVM strip only implements the GNU strip CLI interface 
