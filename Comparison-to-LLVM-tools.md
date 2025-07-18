@@ -11,5 +11,5 @@ ld64:
 - Supports i386, armv6, armv7, armv7s, armv7k, and various other 32-bit architectures
 - Supports Mac OS X 10.7 / iOS 6 and below
 
-vtool:
-- LLVM does not have an implementation of vtool
+missing tools:
+- LLVM lacks implementations of some tools such as vtool
