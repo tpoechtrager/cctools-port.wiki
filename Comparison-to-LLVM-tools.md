@@ -1,8 +1,5 @@
 LLVM has re-implementations of some of the Apple cctools, this page should document all features present in Apple cctools but not the LLVM implementations.
 
-All:
-- Supports iPhoneOS 1.x binaries
-
 strip:
 - Apple's strip CLI interface is different. LLVM strip only implements the GNU strip CLI interface 
 - Supports Mac OS X 10.5 / iPhoneOS 3.0 and below dylibs
